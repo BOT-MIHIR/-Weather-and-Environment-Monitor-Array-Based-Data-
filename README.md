@@ -78,5 +78,3 @@ Think of it like a kitchen:
 - Type 2 history on locations means you can see how details change without losing old information.
 - Making a quarantine table keeps dashboards neat while still telling us when the sensor data looks odd.
 
-## Ready for show and tell
-- Follow [docs/video_demo_script.md](docs/video_demo_script.md) for a friendly five minute demo that walks through data collection, Snowflake processing, automation, and the final dashboards.
