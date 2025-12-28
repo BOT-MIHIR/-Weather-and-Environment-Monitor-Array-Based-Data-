@@ -1,0 +1,27 @@
+{
+  "latitude": 19.076,
+  "longitude": 72.8777,
+  "timezone": "Asia/Kolkata",
+  "hourly": {
+    "time": [
+      "2025-01-01T00:00",
+      "2025-01-01T01:00"
+    ],
+    "temperature_2m": [
+      25.1,
+      24.8
+    ],
+    "relative_humidity_2m": [
+      70,
+      72
+    ],
+    "precipitation": [
+      0.0,
+      0.1
+    ],
+    "windspeed_10m": [
+      5.6,
+      6.1
+    ]
+  }
+}
